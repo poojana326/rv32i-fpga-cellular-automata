@@ -1,0 +1,30 @@
+# macOS system files
+.DS_Store
+
+# Xilinx Vivado generated directories & logs
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.ipdefs/
+*.runs/
+*.sim/
+vivado*.jou
+vivado*.log
+vivado*.str
+*.wdb
+*.dcp
+*.bit
+*.ltx
+*.pb
+*.rpx
+archive_project_summary.txt
+
+# Raw local Vivado archive (kept intact locally; clean sources live in rtl/, tb/, constraints/, firmware/)
+CS2100DE_PROJECT.srcs/
+CS2100DE_PROJECT.xpr
+
+# Simulation binaries (Icarus Verilog / Verilator)
+*.vvp
+*.vcd
+obj_dir/
